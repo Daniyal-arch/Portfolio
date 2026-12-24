@@ -2,6 +2,8 @@
 
 A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS. Features smooth animations, 3D globe visualization, and an impressive design to showcase projects and skills.
 
+How the site is built and delivered (static export, components, trade-offs): [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Features
 
 - **Modern Tech Stack**: Next.js 14, React 18, TypeScript, Tailwind CSS
